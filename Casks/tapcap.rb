@@ -1,6 +1,6 @@
 cask "tapcap" do
   version "0.9.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "53c6ab47902d4c21e2ac9ec2931081527fd863b034f74005279760017b54b5c3"
 
   url "https://github.com/AdeptusAstartes/TapCap/releases/download/#{version}/TapCap-#{version}.dmg"
   name "TapCap"
